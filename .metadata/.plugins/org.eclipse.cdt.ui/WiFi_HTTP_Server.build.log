@@ -1,0 +1,7 @@
+12:05:21 **** Incremental Build of configuration Debug for project WiFi_HTTP_Server ****
+make -j9 all 
+make: *** No rule to make target '/Users/jaspertan/Desktop/SCU/ECEN501/Drivers/BSP/B-L475E-IOT01/stm32l475e_iot01.c', needed by 'Drivers/STM32L4xx_HAL_Driver/stm32l475e_iot01.o'.  Stop.
+"make -j9 all" terminated with exit code 2. Build might be incomplete.
+
+12:05:21 Build Failed. 1 errors, 0 warnings. (took 125ms)
+

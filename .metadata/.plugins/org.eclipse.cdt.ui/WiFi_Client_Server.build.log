@@ -1,0 +1,7 @@
+12:05:21 **** Incremental Build of configuration Debug for project WiFi_Client_Server ****
+make -j9 all 
+make: *** No rule to make target '/Users/jaspertan/Desktop/SCU/ECEN501/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c', needed by 'Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal.o'.  Stop.
+"make -j9 all" terminated with exit code 2. Build might be incomplete.
+
+12:05:21 Build Failed. 1 errors, 0 warnings. (took 117ms)
+

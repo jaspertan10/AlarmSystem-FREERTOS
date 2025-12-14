@@ -1,0 +1,10 @@
+14:43:38 **** Incremental Build of configuration Debug for project alarm_system ****
+make -j9 all 
+arm-none-eabi-size  alarm_system.elf 
+   text	   data	    bss	    dec	    hex	filename
+  70872	    180	  22924	  93976	  16f18	alarm_system.elf
+Finished building: default.size.stdout
+ 
+
+14:43:39 Build Finished. 0 errors, 0 warnings. (took 980ms)
+
